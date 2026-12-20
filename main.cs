@@ -20,14 +20,7 @@ public class Program
 { 
     public static void Main(string[] args)
     {
-            City city_df = new City("ji");
-            Cat cat_bruh = new Cat(125 , "trollbro");
-            Cat cat_baybe = new Cat(1 , "troll");
             
-            city_df.AddCats(cat_bruh);
-            city_df.AddCats(cat_baybe);
-            city_df.ShowStats();
-            city_df.ShowCats();
     }
 }
 }

@@ -455,7 +455,7 @@ class Park : Building
         int price = 65;
         if (NoCoins(price))
         {
-            Building.Add(new FishMarket());
+            City.Add(new FishMarket());
             Console.WriteLine("you just build a FishMarket");
         }
         else
