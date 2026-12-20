@@ -186,6 +186,7 @@ class Park : Building
     private int coins;
     private int food;
     private int happiness;
+    public List<Building> Buildings { get; } = new List<Building>();
      public int Day
     {
         get
@@ -428,7 +429,7 @@ class Park : Building
         int price = 40;
         if (NoCoins(price))
         {
-            Building.Add(new House());
+            Buildings.Add(new House());
             Console.WriteLine("you just build a House");
         }
         else
@@ -441,7 +442,7 @@ class Park : Building
         int price = 50;
         if (NoCoins(price))
         {
-            Building.Add(new Farm());
+            Buildings.Add(new Farm());
             Console.WriteLine("you just build a Farm");
         }
         else
@@ -455,7 +456,7 @@ class Park : Building
         int price = 65;
         if (NoCoins(price))
         {
-            City.Add(new FishMarket());
+            Buildings.Add(new FishMarket());
             Console.WriteLine("you just build a FishMarket");
         }
         else
@@ -468,7 +469,7 @@ class Park : Building
         int price = 45;
         if (NoCoins(price))
         {
-            Building.Add(new Park());
+            Buildings.Add(new Park());
             Console.WriteLine("you just build a Park");
         }
         else
